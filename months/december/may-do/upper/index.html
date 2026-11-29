@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,18 +6,137 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Winter Village — Upper Elementary</title>
   <link rel="stylesheet" href="../assets/css/world.css">
+
+  <style>
+    .locked-room {
+      position: absolute;
+      background: transparent;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lock-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: clamp(22px, 3vw, 42px);
+      background: rgba(15, 35, 55, 0.8);
+      border: 2px solid white;
+      border-radius: 50%;
+      padding: 10px;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .locked-room:hover .lock-badge {
+      transform: scale(1.1);
+    }
+  </style>
 </head>
+
 <body>
   <main class="scene" aria-label="Winter village">
-    <img src="../assets/images/winter-village.png" alt="Six snowy cottages in a mountain village">
-    <a class="hotspot" data-room href="grand-lodge.html" aria-label="The Grand Lodge" title="The Grand Lodge" style="left: 36%; top: 2%; width: 28%; height: 23%;"></a>
-    <a class="hotspot" data-room href="arcade.html" aria-label="Fox’s Arcade" title="Fox’s Arcade" style="left: 2%; top: 25%; width: 28%; height: 29%;"></a>
-    <a class="hotspot" data-room href="reading-nook.html" aria-label="The Reading Nook" title="The Reading Nook" style="left: 36%; top: 26%; width: 27%; height: 29%;"></a>
-    <a class="hotspot" data-room href="digital-footprints.html" aria-label="Digital Footprints" title="Digital Footprints" style="left: 72%; top: 26%; width: 27%; height: 29%;"></a>
-    <a class="hotspot" data-room href="snowflake-studio.html" aria-label="Snowflake Studio" title="Snowflake Studio" style="left: 6%; top: 55%; width: 33%; height: 32%;"></a>
-    <a class="hotspot" data-room href="adventure-peak.html" aria-label="Adventure Peak" title="Adventure Peak" style="left: 60%; top: 55%; width: 32%; height: 32%;"></a>
-    <a class="back" data-dashboard href="../../december-3-dashboard.html">← Back to Must Do / May Do</a>
+
+    <img src="../assets/images/winter-village.png"
+         alt="Six snowy cottages in a mountain village">
+
+    <!-- GRAND LODGE — TEMPORARILY LOCKED -->
+
+    <button class="hotspot locked-room"
+            type="button"
+            aria-label="The Grand Lodge — Locked"
+            title="The Grand Lodge — Coming Soon!"
+            onclick="unlockGrandLodge()"
+            style="left: 36%; top: 2%; width: 28%; height: 23%;">
+      <span class="lock-badge">🔒</span>
+    </button>
+
+    <!-- FOX'S ARCADE -->
+
+    <a class="hotspot"
+       data-room
+       href="arcade.html"
+       aria-label="Fox’s Arcade"
+       title="Fox’s Arcade"
+       style="left: 2%; top: 25%; width: 28%; height: 29%;">
+    </a>
+
+    <!-- THE READING NOOK -->
+
+    <a class="hotspot"
+       data-room
+       href="reading-nook.html"
+       aria-label="The Reading Nook"
+       title="The Reading Nook"
+       style="left: 36%; top: 26%; width: 27%; height: 29%;">
+    </a>
+
+    <!-- DIGITAL FOOTPRINTS -->
+
+    <a class="hotspot"
+       data-room
+       href="digital-footprints.html"
+       aria-label="Digital Footprints"
+       title="Digital Footprints"
+       style="left: 72%; top: 26%; width: 27%; height: 29%;">
+    </a>
+
+    <!-- SNOWFLAKE STUDIO -->
+
+    <a class="hotspot"
+       data-room
+       href="snowflake-studio.html"
+       aria-label="Snowflake Studio"
+       title="Snowflake Studio"
+       style="left: 6%; top: 55%; width: 33%; height: 32%;">
+    </a>
+
+    <!-- ADVENTURE PEAK -->
+
+    <a class="hotspot"
+       data-room
+       href="adventure-peak.html"
+       aria-label="Adventure Peak"
+       title="Adventure Peak"
+       style="left: 60%; top: 55%; width: 32%; height: 32%;">
+    </a>
+
+    <!-- BACK TO UPPER ELEMENTARY DASHBOARD -->
+
+    <a class="back"
+       data-dashboard
+       href="../../december-3-dashboard.html">
+      ← Back to Must Do / May Do
+    </a>
+
   </main>
+
   <script src="../assets/js/world.js"></script>
+
+  <!-- GRAND LODGE TEACHER BYPASS -->
+
+  <script>
+    function unlockGrandLodge() {
+      const pin = prompt(
+        "❄️ The Grand Lodge is Coming Soon!\n\n" +
+        "Teacher access: Enter your passcode."
+      );
+
+      if (pin === null) return;
+
+      if (pin === "0913") {
+        window.location.href = "grand-lodge.html";
+      } else {
+        alert(
+          "🔒 The Grand Lodge is still closed.\n\n" +
+          "Explore another winter cottage!"
+        );
+      }
+    }
+  </script>
+
 </body>
 </html>
