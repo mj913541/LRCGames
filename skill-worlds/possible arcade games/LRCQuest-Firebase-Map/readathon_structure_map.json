@@ -1,0 +1,803 @@
+{
+  "project": "lrcquest-3039e",
+  "root_collection": "readathonV2_schools",
+  "generated_utc": "2026-11-17T18:49:37.968054+00:00",
+  "total_documents_scanned": 28173,
+  "collections": {
+    "readathonV2_schools": {
+      "document_count": 0,
+      "fields": {}
+    },
+    "readathonV2_schools/[document]/avatarCatalog": {
+      "document_count": 1,
+      "fields": {
+        "createdAt": {
+          "timestamp": 1
+        }
+      }
+    },
+    "readathonV2_schools/[document]/avatarCatalog/[document]/items": {
+      "document_count": 52,
+      "fields": {
+        "collection": {
+          "string": 2
+        },
+        "collectionItem": {
+          "string": 2
+        },
+        "createdAt": {
+          "timestamp": 52
+        },
+        "enabled": {
+          "boolean": 52
+        },
+        "imagePath": {
+          "string": 52
+        },
+        "isNew": {
+          "boolean": 2
+        },
+        "itemId": {
+          "string": 52
+        },
+        "maxQty": {
+          "integer": 52
+        },
+        "name": {
+          "string": 52
+        },
+        "previewOffset": {
+          "map": 48
+        },
+        "previewOffsetJson": {
+          "string": 52
+        },
+        "previewScale": {
+          "integer": 52
+        },
+        "price": {
+          "integer": 52
+        },
+        "rarity": {
+          "string": 52
+        },
+        "slot": {
+          "string": 52
+        },
+        "sort": {
+          "integer": 52
+        },
+        "sortOrder": {
+          "integer": 52
+        },
+        "subslot": {
+          "string": 52
+        },
+        "type": {
+          "string": 52
+        },
+        "updatedAt": {
+          "timestamp": 52
+        }
+      }
+    },
+    "readathonV2_schools/[document]/bookBracketUserProgress": {
+      "document_count": 2,
+      "fields": {
+        "bookStates": {
+          "map": 2
+        },
+        "completedMatchupIds": {
+          "array": 2
+        },
+        "createdAt": {
+          "timestamp": 2
+        },
+        "eventId": {
+          "string": 2
+        },
+        "lastActionAt": {
+          "timestamp": 2
+        },
+        "matchupStates": {
+          "map": 2
+        },
+        "roundCompletion": {
+          "map": 2
+        },
+        "schoolId": {
+          "string": 2
+        },
+        "teacherUnlockedMatchupIds": {
+          "array": 2
+        },
+        "totalRubiesAwarded": {
+          "integer": 2
+        },
+        "updatedAt": {
+          "timestamp": 2
+        },
+        "userId": {
+          "string": 2
+        },
+        "votedMatchupIds": {
+          "array": 2
+        }
+      }
+    },
+    "readathonV2_schools/[document]/homerooms": {
+      "document_count": 33,
+      "fields": {
+        "active": {
+          "boolean": 33
+        },
+        "grade": {
+          "integer": 33
+        },
+        "teacherId": {
+          "string": 33
+        }
+      }
+    },
+    "readathonV2_schools/[document]/leaderboards": {
+      "document_count": 1,
+      "fields": {
+        "schoolId": {
+          "string": 1
+        },
+        "topGrades": {
+          "array": 1
+        },
+        "topHomerooms": {
+          "array": 1
+        },
+        "topStudents": {
+          "array": 1
+        },
+        "updatedAt": {
+          "timestamp": 1
+        }
+      }
+    },
+    "readathonV2_schools/[document]/prizeCatalog": {
+      "document_count": 29,
+      "fields": {
+        "active": {
+          "boolean": 29
+        },
+        "category": {
+          "string": 29
+        },
+        "description": {
+          "string": 29
+        },
+        "donationsNeeded": {
+          "integer": 19,
+          "number": 10
+        },
+        "image": {
+          "string": 29
+        },
+        "name": {
+          "string": 29
+        },
+        "price": {
+          "integer": 19,
+          "number": 10
+        },
+        "prizeId": {
+          "string": 29
+        },
+        "schoolId": {
+          "string": 29
+        },
+        "shelf": {
+          "string": 29
+        },
+        "sort": {
+          "integer": 29
+        },
+        "stock": {
+          "integer": 2
+        },
+        "updatedAt": {
+          "timestamp": 29
+        }
+      }
+    },
+    "readathonV2_schools/[document]/prizeOrders": {
+      "document_count": 3,
+      "fields": {
+        "cancelReason": {
+          "null": 2,
+          "string": 1
+        },
+        "cancelledAt": {
+          "null": 2,
+          "timestamp": 1
+        },
+        "cancelledBy": {
+          "null": 2,
+          "string": 1
+        },
+        "category": {
+          "string": 3
+        },
+        "createdAt": {
+          "timestamp": 3
+        },
+        "deliveredAt": {
+          "null": 1,
+          "timestamp": 2
+        },
+        "deliveredBy": {
+          "null": 1,
+          "string": 2
+        },
+        "donationsTotalAtRedemption": {
+          "integer": 3
+        },
+        "fulfilledAt": {
+          "null": 1,
+          "timestamp": 2
+        },
+        "fulfilledBy": {
+          "null": 1,
+          "string": 2
+        },
+        "fulfillmentStatus": {
+          "string": 3
+        },
+        "image": {
+          "string": 3
+        },
+        "minimumDonationsNeeded": {
+          "integer": 3
+        },
+        "orderId": {
+          "string": 3
+        },
+        "price": {
+          "integer": 3
+        },
+        "prizeCreditEarnedAtRedemption": {
+          "integer": 3
+        },
+        "prizeCreditRemainingAfterRedemption": {
+          "integer": 3
+        },
+        "prizeCreditSpentAfterRedemption": {
+          "integer": 3
+        },
+        "prizeCreditSpentBeforeRedemption": {
+          "integer": 3
+        },
+        "prizeId": {
+          "string": 3
+        },
+        "prizeName": {
+          "string": 3
+        },
+        "requestedAt": {
+          "timestamp": 3
+        },
+        "requestedByRole": {
+          "string": 3
+        },
+        "schoolId": {
+          "string": 3
+        },
+        "status": {
+          "string": 3
+        },
+        "studentDisplayName": {
+          "string": 3
+        },
+        "updatedAt": {
+          "timestamp": 3
+        },
+        "userId": {
+          "string": 3
+        }
+      }
+    },
+    "readathonV2_schools/[document]/publicStudents": {
+      "document_count": 572,
+      "fields": {
+        "active": {
+          "boolean": 572
+        },
+        "displayName": {
+          "string": 572
+        },
+        "grade": {
+          "integer": 572
+        },
+        "homeroomId": {
+          "string": 572
+        },
+        "houseId": {
+          "null": 134
+        }
+      }
+    },
+    "readathonV2_schools/[document]/secrets": {
+      "document_count": 673,
+      "fields": {
+        "pinHash": {
+          "string": 673
+        }
+      }
+    },
+    "readathonV2_schools/[document]/transactions": {
+      "document_count": 11438,
+      "fields": {
+        "actionType": {
+          "string": 11438
+        },
+        "approvedAt": {
+          "timestamp": 2951
+        },
+        "approvedByUserId": {
+          "string": 2951
+        },
+        "avatarItemId": {
+          "string": 1910
+        },
+        "avatarItemSlot": {
+          "string": 1910
+        },
+        "dateKey": {
+          "string": 11438
+        },
+        "deltaMinutes": {
+          "integer": 11436,
+          "number": 2
+        },
+        "deltaMoneyRaisedCents": {
+          "integer": 11438
+        },
+        "deltaRubies": {
+          "integer": 11438
+        },
+        "homeroomId": {
+          "string": 134
+        },
+        "note": {
+          "string": 11438
+        },
+        "rejectReason": {
+          "string": 77
+        },
+        "rejectedAt": {
+          "timestamp": 77
+        },
+        "rejectedByUserId": {
+          "string": 77
+        },
+        "relatedTxId": {
+          "string": 2952
+        },
+        "source": {
+          "string": 11438
+        },
+        "status": {
+          "string": 11438
+        },
+        "submittedByUserId": {
+          "string": 11438
+        },
+        "targetUserId": {
+          "string": 11438
+        },
+        "timestamp": {
+          "timestamp": 11438
+        }
+      }
+    },
+    "readathonV2_schools/[document]/userRoomState": {
+      "document_count": 204,
+      "fields": {
+        "avatarBaseId": {
+          "null": 32,
+          "string": 172
+        },
+        "avatarPlacement": {
+          "map": 204
+        },
+        "avatarPlacement.scale": {
+          "integer": 136,
+          "number": 68
+        },
+        "avatarPlacement.x": {
+          "integer": 74,
+          "number": 130
+        },
+        "avatarPlacement.y": {
+          "integer": 91,
+          "number": 113
+        },
+        "avatarPlacement.z": {
+          "integer": 204
+        },
+        "backgroundId": {
+          "null": 66,
+          "string": 138
+        },
+        "floorPlacements": {
+          "array": 204
+        },
+        "petPlacement": {
+          "map": 32,
+          "null": 50
+        },
+        "petPlacement.itemId": {
+          "string": 32
+        },
+        "petPlacement.scale": {
+          "integer": 32
+        },
+        "petPlacement.x": {
+          "integer": 2,
+          "number": 30
+        },
+        "petPlacement.y": {
+          "integer": 4,
+          "number": 28
+        },
+        "petPlacement.z": {
+          "integer": 32
+        },
+        "petPlacements": {
+          "array": 181
+        },
+        "updatedAt": {
+          "timestamp": 204
+        },
+        "wallPlacements": {
+          "array": 204
+        },
+        "wearableIds": {
+          "array": 204
+        }
+      }
+    },
+    "readathonV2_schools/[document]/users": {
+      "document_count": 674,
+      "fields": {
+        "active": {
+          "boolean": 674
+        },
+        "canAwardHomerooms": {
+          "string": 102
+        },
+        "displayName": {
+          "string": 674
+        },
+        "email": {
+          "null": 673,
+          "string": 1
+        },
+        "prizeCreditSpent": {
+          "integer": 1
+        },
+        "role": {
+          "string": 674
+        },
+        "updatedAt": {
+          "timestamp": 1
+        }
+      }
+    },
+    "readathonV2_schools/[document]/users/[document]/avatarRoom": {
+      "document_count": 3,
+      "fields": {
+        "equipped": {
+          "map": 3
+        },
+        "equipped.accessory": {
+          "null": 3
+        },
+        "equipped.background": {
+          "null": 1
+        },
+        "equipped.base": {
+          "null": 1
+        },
+        "equipped.body": {
+          "null": 3
+        },
+        "equipped.head": {
+          "null": 3
+        },
+        "equipped.pet": {
+          "null": 3
+        },
+        "placed": {
+          "map": 3
+        },
+        "placed.floor1": {
+          "null": 3
+        },
+        "placed.floor2": {
+          "null": 3
+        },
+        "placed.wall1": {
+          "null": 3
+        },
+        "placed.wall2": {
+          "null": 3
+        },
+        "updatedAt": {
+          "timestamp": 3
+        }
+      }
+    },
+    "readathonV2_schools/[document]/users/[document]/readathon": {
+      "document_count": 674,
+      "fields": {
+        "minutesPendingTotal": {
+          "integer": 674
+        },
+        "minutesTotal": {
+          "integer": 674
+        },
+        "moneyRaisedCents": {
+          "integer": 674
+        },
+        "prizeCreditSpent": {
+          "integer": 1
+        },
+        "rubiesBalance": {
+          "integer": 674
+        },
+        "rubiesLifetimeEarned": {
+          "integer": 674
+        },
+        "rubiesLifetimeSpent": {
+          "integer": 674
+        },
+        "updatedAt": {
+          "timestamp": 1
+        }
+      }
+    },
+    "readathonV2_schools/[document]/users/[document]/readathon/[document]/inventory": {
+      "document_count": 1910,
+      "fields": {
+        "itemId": {
+          "string": 1910
+        },
+        "owned": {
+          "boolean": 1910
+        },
+        "pricePaid": {
+          "integer": 1910
+        },
+        "purchasedAt": {
+          "timestamp": 1910
+        },
+        "slot": {
+          "string": 1910
+        },
+        "source": {
+          "string": 1910
+        }
+      }
+    },
+    "readathonV2_schools/[document]/users/[document]/skillGames": {
+      "document_count": 188,
+      "fields": {
+        "bestStreak": {
+          "integer": 188
+        },
+        "challengeUnlocked": {
+          "boolean": 188
+        },
+        "correctAnswers": {
+          "integer": 1
+        },
+        "correctTaps": {
+          "integer": 187
+        },
+        "currentStreak": {
+          "integer": 188
+        },
+        "daily": {
+          "map": 188
+        },
+        "daily.dateKey": {
+          "string": 188
+        },
+        "daily.rewardWins": {
+          "integer": 188
+        },
+        "daily.rubiesEarnedToday": {
+          "integer": 188
+        },
+        "gameId": {
+          "string": 188
+        },
+        "lastPlayedAt": {
+          "null": 1,
+          "timestamp": 187
+        },
+        "lastRewardedAt": {
+          "null": 1,
+          "timestamp": 187
+        },
+        "lifetimeRubiesEarned": {
+          "integer": 188
+        },
+        "masteryState": {
+          "string": 188
+        },
+        "modeStats": {
+          "map": 188
+        },
+        "modeStats.basic": {
+          "map": 1
+        },
+        "modeStats.basic.passed": {
+          "integer": 1
+        },
+        "modeStats.basic.played": {
+          "integer": 1
+        },
+        "modeStats.challenge": {
+          "map": 188
+        },
+        "modeStats.challenge.passed": {
+          "integer": 188
+        },
+        "modeStats.challenge.played": {
+          "integer": 188
+        },
+        "modeStats.practice": {
+          "map": 188
+        },
+        "modeStats.practice.passed": {
+          "integer": 188
+        },
+        "modeStats.practice.played": {
+          "integer": 188
+        },
+        "modeStats.quest": {
+          "map": 187
+        },
+        "modeStats.quest.passed": {
+          "integer": 187
+        },
+        "modeStats.quest.played": {
+          "integer": 187
+        },
+        "title": {
+          "string": 188
+        },
+        "totalClears": {
+          "integer": 187
+        },
+        "totalQuestions": {
+          "integer": 1
+        },
+        "totalRoundsPassed": {
+          "integer": 188
+        },
+        "totalRoundsPlayed": {
+          "integer": 188
+        },
+        "totalTapAttempts": {
+          "integer": 187
+        },
+        "weakItems": {
+          "array": 188
+        }
+      }
+    },
+    "readathonV2_schools/[document]/users/[document]/videoLibrary": {
+      "document_count": 268,
+      "fields": {
+        "completedCount": {
+          "integer": 268
+        },
+        "completedVideos": {
+          "integer": 1
+        },
+        "earnedRubies": {
+          "integer": 268
+        },
+        "totalRubiesAwarded": {
+          "integer": 1
+        },
+        "updatedAt": {
+          "timestamp": 268
+        }
+      }
+    },
+    "readathonV2_schools/[document]/users/[document]/videoProgress": {
+      "document_count": 10752,
+      "fields": {
+        "completed": {
+          "boolean": 10752
+        },
+        "completedAt": {
+          "null": 8376,
+          "timestamp": 2176
+        },
+        "durationSeconds": {
+          "integer": 10752
+        },
+        "lastWatchedAt": {
+          "null": 8027,
+          "timestamp": 2725
+        },
+        "resumeAtSeconds": {
+          "integer": 10752
+        },
+        "rubiesAwarded": {
+          "integer": 10752
+        },
+        "rubiesPlanned": {
+          "integer": 10752
+        },
+        "suspiciousSkips": {
+          "integer": 10752
+        },
+        "title": {
+          "string": 10752
+        },
+        "updatedAt": {
+          "timestamp": 10752
+        },
+        "videoKey": {
+          "string": 10752
+        },
+        "watchPercent": {
+          "integer": 10752
+        },
+        "watchedSecondCount": {
+          "integer": 10752
+        },
+        "youtubeId": {
+          "string": 10752
+        },
+        "youtubeUrl": {
+          "string": 10752
+        }
+      }
+    },
+    "readathonV2_schools/[document]/users/[document]/videoVotes": {
+      "document_count": 696,
+      "fields": {
+        "label": {
+          "string": 696
+        },
+        "leftVideoId": {
+          "string": 696
+        },
+        "matchNumber": {
+          "integer": 696
+        },
+        "matchupId": {
+          "string": 696
+        },
+        "rightVideoId": {
+          "string": 696
+        },
+        "roundNumber": {
+          "integer": 696
+        },
+        "selectedVideoId": {
+          "string": 696
+        },
+        "submittedAt": {
+          "timestamp": 696
+        },
+        "updatedAt": {
+          "timestamp": 696
+        }
+      }
+    }
+  },
+  "privacy_note": "Contains collection names, field names, types and counts only; no document IDs or values."
+}
