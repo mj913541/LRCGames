@@ -71,3 +71,5 @@ node_modules/
 # Never commit large videos
 videos/**/*.mp4
 
+# Santa's Workshop - private email backend
+/events/secret-santa/santa-functions/
