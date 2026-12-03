@@ -11,6 +11,19 @@
         "firebase-debug.*.log",
         "*.local"
       ]
+    },
+    {
+      "source": "events/secret-santa/santa-functions",
+      "codebase": "secret-santa",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local",
+        ".env*"
+      ]
     }
   ],
   "hosting": {

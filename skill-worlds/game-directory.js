@@ -1,6 +1,6 @@
 window.SKILL_GAMES = [
   {
-    "path": "Math_Meadow/games/comparison_prek-k_more-or-less.html",
+    "path": "learning-games/math/comparison-prek-k-more-or-less/index.html",
     "title": "More or Less?",
     "grades": "lower",
     "categories": [
@@ -10,7 +10,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "Math_Meadow/games/counting_prek-k_build-a-pizza.html",
+    "path": "learning-games/math/counting-prek-k-build-a-pizza/index.html",
     "title": "Build a Pizza",
     "grades": "lower",
     "categories": [
@@ -20,7 +20,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "Math_Meadow/games/counting_prek-k_counting-garden.html",
+    "path": "learning-games/math/counting-prek-k-counting-garden/index.html",
     "title": "Counting Garden",
     "grades": "lower",
     "categories": [
@@ -30,7 +30,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "Math_Meadow/games/counting_prek-k_feed-the-hungry-monster.html",
+    "path": "learning-games/math/counting-prek-k-feed-the-hungry-monster/index.html",
     "title": "Feed the Hungry Monster",
     "grades": "lower",
     "categories": [
@@ -40,7 +40,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "Math_Meadow/games/geometry_prek-k_shape-safari.html",
+    "path": "learning-games/math/geometry-prek-k-shape-safari/index.html",
     "title": "Shape Safari",
     "grades": "lower",
     "categories": [
@@ -50,7 +50,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "Math_Meadow/games/measurement_prek-k_big-or-small.html",
+    "path": "learning-games/math/measurement-prek-k-big-or-small/index.html",
     "title": "Big or Small?",
     "grades": "lower",
     "categories": [
@@ -60,7 +60,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "Math_Meadow/games/number-sense_prek-k_number-lily-pads.html",
+    "path": "learning-games/math/number-sense-prek-k-number-lily-pads/index.html",
     "title": "Number Lily Pads",
     "grades": "lower",
     "categories": [
@@ -70,7 +70,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "Math_Meadow/games/number-sense_prek-k_number-parking-lot.html",
+    "path": "learning-games/math/number-sense-prek-k-number-parking-lot/index.html",
     "title": "Number Parking Lot",
     "grades": "lower",
     "categories": [
@@ -80,7 +80,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "Math_Meadow/games/patterns_prek-k_pattern-train.html",
+    "path": "learning-games/math/patterns-prek-k-pattern-train/index.html",
     "title": "Pattern Train",
     "grades": "lower",
     "categories": [
@@ -91,7 +91,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "Math_Meadow/games/sorting_prek-k_teddy-bear-sorting-factory.html",
+    "path": "learning-games/math/sorting-prek-k-teddy-bear-sorting-factory/index.html",
     "title": "Teddy Bear Sorting Factory",
     "grades": "lower",
     "categories": [
@@ -101,7 +101,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "abc-order_picture-book-shelving.html",
+    "path": "library-skills/alphabetical-order/abc-order-picture-book-shelving/index.html",
     "title": "ABC Order Shelvng (Picture Books)",
     "grades": "lower",
     "categories": [
@@ -111,7 +111,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "book-care_matching.html",
+    "path": "library-skills/book-care/book-care-matching/index.html",
     "title": "Book Care Matching",
     "grades": "lower",
     "categories": [
@@ -121,7 +121,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "digital-media-world/fifth-grade.html",
+    "path": "technology-skills/digital-media/fifth-grade/index.html",
     "title": "🛡️ Digital Truth Agency",
     "grades": "upper",
     "categories": [
@@ -131,7 +131,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "digital-media-world/first-grade.html",
+    "path": "technology-skills/digital-media/first-grade/index.html",
     "title": "🏰 Storybook Rescue",
     "grades": "lower",
     "categories": [
@@ -141,7 +141,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "digital-media-world/fourth-grade.html",
+    "path": "technology-skills/digital-media/fourth-grade/index.html",
     "title": "📺 Breaking News Studio",
     "grades": "upper",
     "categories": [
@@ -151,7 +151,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "digital-media-world/kindergarten.html",
+    "path": "technology-skills/digital-media/kindergarten/index.html",
     "title": "🏭 Book Factory Frenzy",
     "grades": "lower",
     "categories": [
@@ -161,7 +161,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "digital-media-world/second-grade.html",
+    "path": "technology-skills/digital-media/second-grade/index.html",
     "title": "🗺️ Text Feature Treasure Hunt",
     "grades": "lower",
     "categories": [
@@ -171,7 +171,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "digital-media-world/third-grade.html",
+    "path": "technology-skills/digital-media/third-grade/index.html",
     "title": "🔎 Search Engine Detective",
     "grades": "upper",
     "categories": [
@@ -181,7 +181,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "fiction-nonfiction/fifth-grade.html",
+    "path": "library-skills/fiction-nonfiction/fifth-grade/index.html",
     "title": "Same Topic Showdown",
     "grades": "upper",
     "categories": [
@@ -191,7 +191,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "fiction-nonfiction/first-grade.html",
+    "path": "library-skills/fiction-nonfiction/first-grade/index.html",
     "title": "Book Detective",
     "grades": "lower",
     "categories": [
@@ -201,7 +201,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "fiction-nonfiction/fourth-grade.html",
+    "path": "library-skills/fiction-nonfiction/fourth-grade/index.html",
     "title": "Information Investigators",
     "grades": "upper",
     "categories": [
@@ -211,7 +211,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "fiction-nonfiction/kindergarten.html",
+    "path": "library-skills/fiction-nonfiction/kindergarten/index.html",
     "title": "Real or Make-Believe?",
     "grades": "lower",
     "categories": [
@@ -221,7 +221,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "fiction-nonfiction/second-grade.html",
+    "path": "library-skills/fiction-nonfiction/second-grade/index.html",
     "title": "Text Feature Safari",
     "grades": "lower",
     "categories": [
@@ -231,7 +231,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "fiction-nonfiction/third-grade.html",
+    "path": "library-skills/fiction-nonfiction/third-grade/index.html",
     "title": "Library Sorting Lab",
     "grades": "upper",
     "categories": [
@@ -241,7 +241,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "jungleGames12/keyboardGame1LetterCatchJungle.html",
+    "path": "technology-skills/keyboard-skills/keyboardgame1lettercatchjungle/index.html",
     "title": "Monkey Letter Catch - LB Bonus & Label",
     "grades": "lower",
     "categories": [
@@ -253,7 +253,7 @@ window.SKILL_GAMES = [
     ]
   },
   {
-    "path": "jungleGames12/keyboardGame2KeyboardHuntJungle.html",
+    "path": "technology-skills/keyboard-skills/keyboardgame2keyboardhuntjungle/index.html",
     "title": "Lion Keyboard Hunt",
     "grades": "lower",
     "categories": [
@@ -265,7 +265,7 @@ window.SKILL_GAMES = [
     ]
   },
   {
-    "path": "jungleGames12/keyboardGame3TypingTrailJungle.html",
+    "path": "technology-skills/keyboard-skills/keyboardgame3typingtrailjungle/index.html",
     "title": "Jungle Typing Trail",
     "grades": "lower",
     "categories": [
@@ -277,7 +277,7 @@ window.SKILL_GAMES = [
     ]
   },
   {
-    "path": "jungleGames12/mouseGame1ClickAdventureJungle.html",
+    "path": "technology-skills/mouse-skills/mousegame1clickadventurejungle/index.html",
     "title": "Click Adventure",
     "grades": "lower",
     "categories": [
@@ -291,7 +291,7 @@ window.SKILL_GAMES = [
     ]
   },
   {
-    "path": "jungleGames12/mouseGame2DragAndDropJungle.html",
+    "path": "technology-skills/mouse-skills/mousegame2draganddropjungle/index.html",
     "title": "Banana Drag Basket",
     "grades": "lower",
     "categories": [
@@ -304,7 +304,7 @@ window.SKILL_GAMES = [
     ]
   },
   {
-    "path": "jungleGames12/mouseGame3ScrollJungle.html",
+    "path": "technology-skills/mouse-skills/mousegame3scrolljungle/index.html",
     "title": "Scroll to Explore - Ultimate",
     "grades": "lower",
     "categories": [
@@ -314,7 +314,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "jungleGames12/mouseGame4PuzzleJungle.html",
+    "path": "technology-skills/mouse-skills/mousegame4puzzlejungle/index.html",
     "title": "Jungle Puzzle - Multi-Level",
     "grades": "lower",
     "categories": [
@@ -325,7 +325,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "keyboard-typing/keyboard_home-row-keys-focus.html",
+    "path": "technology-skills/keyboard-skills/keyboard-home-row-keys-focus/index.html",
     "title": "Chromebook Keyboard Drag and Drop Game",
     "grades": "lower,upper",
     "categories": [
@@ -335,7 +335,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "originals-to-copy/abc-order.html",
+    "path": "puzzles/logic/abc-order/index.html",
     "title": "Sliding Letters Game",
     "grades": "lower,upper",
     "categories": [
@@ -345,7 +345,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "originals-to-copy/alphabet-burst.html",
+    "path": "technology-skills/keyboard-skills/alphabet-burst/index.html",
     "title": "Alpha-Burst",
     "grades": "lower,upper",
     "categories": [
@@ -359,7 +359,7 @@ window.SKILL_GAMES = [
     ]
   },
   {
-    "path": "originals-to-copy/book-care-crime-scene-game.html",
+    "path": "library-skills/book-care/book-care-crime-scene-game/index.html",
     "title": "LRC Book Care Detectives",
     "grades": "upper",
     "categories": [
@@ -369,7 +369,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "originals-to-copy/homeRowSightWords.html",
+    "path": "technology-skills/keyboard-skills/homerowsightwords/index.html",
     "title": "Typing Game",
     "grades": "lower,upper",
     "categories": [
@@ -381,7 +381,7 @@ window.SKILL_GAMES = [
     ]
   },
   {
-    "path": "originals-to-copy/sightWordsTyping.html",
+    "path": "technology-skills/keyboard-skills/sightwordstyping/index.html",
     "title": "Typing Game",
     "grades": "lower,upper",
     "categories": [
@@ -393,7 +393,7 @@ window.SKILL_GAMES = [
     ]
   },
   {
-    "path": "originals-to-copy/singleLetterTyping.html",
+    "path": "technology-skills/keyboard-skills/singlelettertyping/index.html",
     "title": "Single LetterTyping Game",
     "grades": "lower,upper",
     "categories": [
@@ -403,7 +403,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "originals-to-copy/stayingSafeOnline.html",
+    "path": "technology-skills/digital-citizenship/stayingsafeonline/index.html",
     "title": "🛡️ Stay Safe Online! | Digital Safety Game",
     "grades": "lower,upper",
     "categories": [
@@ -413,7 +413,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "originals-to-copy/text-detectives-game.html",
+    "path": "library-skills/research/text-detectives-game/index.html",
     "title": "Text Feature Detectives",
     "grades": "upper",
     "categories": [
@@ -423,7 +423,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "originals-to-copy/typingWarmUp.html",
+    "path": "technology-skills/keyboard-skills/typingwarmup/index.html",
     "title": "Typing Game: Home Row + L and B",
     "grades": "lower,upper",
     "categories": [
@@ -433,7 +433,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "parts-of-a-book/parts-of-a-book_L0_matching.html",
+    "path": "library-skills/parts-of-a-book/parts-of-a-book-l0-matching/index.html",
     "title": "First Grade | Book Parts",
     "grades": "lower",
     "categories": [
@@ -443,7 +443,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "parts-of-a-book/parts-of-a-book_L1a_matching.html",
+    "path": "library-skills/parts-of-a-book/parts-of-a-book-l1a-matching/index.html",
     "title": "First Grade | Book Parts & Their Jobs",
     "grades": "lower",
     "categories": [
@@ -453,7 +453,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "parts-of-a-book/parts-of-a-book_L1b_matching.html",
+    "path": "library-skills/parts-of-a-book/parts-of-a-book-l1b-matching/index.html",
     "title": "First Grade | Book Parts & Their Jobs",
     "grades": "lower",
     "categories": [
@@ -463,7 +463,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "parts-of-a-book/parts-of-a-book_adventure.html",
+    "path": "library-skills/parts-of-a-book/parts-of-a-book-adventure/index.html",
     "title": "Book Parts Adventure",
     "grades": "lower,upper",
     "categories": [
@@ -474,7 +474,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "parts-of-a-book/parts-of-a-book_bonanza.html",
+    "path": "library-skills/parts-of-a-book/parts-of-a-book-bonanza/index.html",
     "title": "Book Parts Bonanza | Mrs. Albrecht's LRC",
     "grades": "lower",
     "categories": [
@@ -485,7 +485,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "parts-of-a-book/parts-of-a-book_falling.html",
+    "path": "library-skills/parts-of-a-book/parts-of-a-book-falling/index.html",
     "title": "LRC Quest | Book Parts Catch",
     "grades": "lower",
     "categories": [
@@ -495,7 +495,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "parts-of-a-book/parts-of-a-book_mouse-game-4-puzzle.html",
+    "path": "library-skills/parts-of-a-book/parts-of-a-book-mouse-game-4-puzzle/index.html",
     "title": "LRC Quest | Book Parts Puzzle",
     "grades": "lower",
     "categories": [
@@ -506,7 +506,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "possible arcade games/acorn-adventure-click-to-carry.html",
+    "path": "learning-games/math/acorn-adventure-click-to-carry/index.html",
     "title": "Acorn Adventure",
     "grades": "lower",
     "categories": [
@@ -517,7 +517,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "possible arcade games/asteroid-attack.html",
+    "path": "adventure-games/arcade/asteroid-attack/index.html",
     "title": "Asteroid Attack",
     "grades": "lower,upper",
     "categories": [
@@ -527,7 +527,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "possible arcade games/ice-cream-shoppe.html",
+    "path": "learning-games/math/ice-cream-shoppe/index.html",
     "title": "LRC Quest · Ice Cream Shoppe",
     "grades": "lower",
     "categories": [
@@ -538,7 +538,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "possible arcade games/ispy_sound_it_out_one_screen.html",
+    "path": "puzzles/logic/ispy-sound-it-out-one-screen/index.html",
     "title": "LRC Quest | I Spy: Sound It Out!",
     "grades": "lower",
     "categories": [
@@ -549,7 +549,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "possible arcade games/lrc_word_search_topics.html",
+    "path": "puzzles/word-searches/lrc-word-search-topics/index.html",
     "title": "LRC Quest • Word Search Arcade",
     "grades": "lower,upper",
     "categories": [
@@ -559,7 +559,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "possible arcade games/monster-munch.html",
+    "path": "adventure-games/arcade/monster-munch/index.html",
     "title": "Monster Munch",
     "grades": "lower,upper",
     "categories": [
@@ -569,7 +569,7 @@ window.SKILL_GAMES = [
     "missing": []
   },
   {
-    "path": "possible arcade games/shape-castle-dragon-adventure.html",
+    "path": "learning-games/math/shape-castle-dragon-adventure/index.html",
     "title": "Shape Castle • Dragon Adventure",
     "grades": "lower",
     "categories": [
