@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curriculum Connections | Long Beach LRC</title>
+<style>
+:root{color-scheme:light;--green:#24533b;--gold:#d8b650;--ink:#24332b;--muted:#626e66;--line:#e1e7e1}*{box-sizing:border-box}body{margin:0;background:#f5f7f4;color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}main{max-width:1000px;margin:48px auto;padding:0 22px}header{border-top:5px solid var(--gold);padding:30px 0 22px}.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.14em;color:var(--green);text-transform:uppercase}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;letter-spacing:-.04em;margin:12px 0;color:var(--green)}p{margin:10px 0;color:var(--muted)}.table-wrap{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 5px 20px #24533b08}table{width:100%;border-collapse:collapse;text-align:left}th{background:var(--green);color:white;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase}th,td{padding:17px 20px}td{border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}td:first-child{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}td:nth-child(2){font-weight:600}td:last-child,th:last-child{text-align:right}a.collection{display:inline-block;background:var(--green);color:white;text-decoration:none;font-size:.85rem;font-weight:600;padding:9px 15px;border-radius:6px;white-space:nowrap}a.collection:hover{background:#356e4d}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.pending{font-size:.83rem;color:var(--muted)}footer{padding:22px 0;font-size:.9rem;color:var(--muted)}footer strong{color:var(--green)}@media(max-width:540px){main{margin:20px auto;padding:0 12px}th,td{padding:13px 9px}td:nth-child(2){font-size:.88rem}td:first-child{font-size:.8rem}a.collection{padding:8px;font-size:.76rem}.pending{font-size:.72rem}}
+.bin-ready{color:#24533b;font-weight:700;font-size:.85rem;background:#eaf3e9;padding:6px 10px;border-radius:6px;display:inline-block}.bin-status{font-size:.83rem;color:var(--muted)}td:nth-child(3),th:nth-child(3){text-align:right}@media(max-width:540px){.table-wrap{overflow-x:auto}table{min-width:480px}.bin-ready,.bin-status{font-size:.72rem}}
+</style>
+</head>
+<body><main>
+<header><div class="eyebrow">Long Beach Elementary · LRC</div><h1>Curriculum Connections</h1><p>Explore curated book collections that support your classroom curriculum. Select a collection to browse books in Destiny and place holds.</p><p>All ten curriculum collections are available to browse.</p><p>Collections marked <strong>In the bins</strong> are ready for paper checkout.</p></header>
+<div class="table-wrap"><table aria-label="Curriculum book collections"><thead><tr><th scope="col">Unit</th><th scope="col">Curriculum theme</th><th scope="col">Collection</th><th scope="col">LRC Bins</th></tr></thead><tbody id="unit-list"></tbody></table></div>
+<footer>Need something specific? Let me know!<br><strong>Mrs. Albrecht</strong> · Long Beach LRC</footer>
+</main>
+<script>
+// UPDATE COLLECTIONS HERE: paste the Destiny URL between the empty quotes.
+// Change inBins from false to true when the collection is ready for paper checkout.
+// Change it back to false when the collection is no longer in the bins.
+const units = [
+  { number: 1, title: 'Life Science', url: 'https://library.sd308.org/collectionsweb/collection/6b184aecb36deacd3d24d5af?h=961c760dc3560aebda632ed1f7feaf14d8c5f29d2e97e775177b5bda49818ec1', inBins: false },
+  { number: 2, title: 'Character Matters', url: 'https://library.sd308.org/collectionsweb/collection/6b184bf2ac874152d2f724d0?h=bd8423cfbc2884559d08aff9b998d8500dadbf9a821e9fa85348163011507455', inBins: false },
+  { number: 3, title: 'Government and Citizenship', url: 'https://library.sd308.org/collectionsweb/collection/6b184c66ac874152d2f724d8?h=a05c93939357f2ed13e49db20cdbe4a4a57a9f8bc75fc993dc7815d9217c4c07', inBins: false },
+  { number: 4, title: 'Perspectives in Literature', url: 'https://library.sd308.org/collectionsweb/collection/6b183443296487b85adbcaa7?h=caf3d014046d0d0e25ca18cc6f9bc3d1d19cdf49f5ee745471ee5999529c47b6', inBins: false },
+  { number: 5, title: 'Technology and Society', url: 'https://library.sd308.org/collectionsweb/collection/6b1834f1b36deacd3d24d4bc?h=66f5f70fc8d0a8637dc5769a14609123cd1c4de82670d67fd5fe31de34ddcc21', inBins: false },
+  { number: 6, title: 'Themes Across Cultures', url: 'https://library.sd308.org/collectionsweb/collection/6b18353aac874152d2f723df?h=5c5df6912a0994fd7930e48eec24909e1e82e686c3a8a1c62583ba4531ad47af', inBins: false },
+  { number: 7, title: 'History, Culture, and Geography', url: 'https://library.sd308.org/collectionsweb/collection/6b1847a5296487b85adbcb82?h=188620273052e620d2b81ecadff949cc85f2987c447d3e8a6606ff20efd90bf6', inBins: false },
+  { number: 8, title: 'Earth Science', url: 'https://library.sd308.org/collectionsweb/collection/6b1848e8b36deacd3d24d593?h=5ee78247918dc4156d939f597e091ba3c4bda3acb51c8135cc7d7efd40286756', inBins: false },
+  { number: 9, title: 'Economics', url: 'https://library.sd308.org/collectionsweb/collection/6b184965b36deacd3d24d59d?h=2667abe23021438cb47c0f0f455ab4a2de470a4d70822110fa5dc1c2357bacac', inBins: false },
+  { number: 10, title: 'Physical Science', url: 'https://library.sd308.org/collectionsweb/collection/6b184a0eac874152d2f724b8?h=b92e0b7c305e2cb9089c915b4a73da3634143ca6246e38634709ca3709871309', inBins: false }
+];
+const list = document.getElementById('unit-list');
+for (const unit of units) {
+  const row = list.insertRow();
+  row.insertCell().textContent = unit.number;
+  row.insertCell().textContent = unit.title;
+  const cell = row.insertCell();
+  if (unit.url) {
+    const link = document.createElement('a');
+    link.className = 'collection';
+    link.href = unit.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = 'Browse Books ↗';
+    link.setAttribute('aria-label', `Browse books for Unit ${unit.number}: ${unit.title} (opens in a new tab)`);
+    cell.append(link);
+  } else {
+    const status = document.createElement('span');
+    status.className = 'pending';
+    status.textContent = 'Link to be added';
+    cell.append(status);
+  }
+  const binCell = row.insertCell();
+  const binStatus = document.createElement('span');
+  binStatus.className = unit.inBins ? 'bin-ready' : 'bin-status';
+  binStatus.textContent = unit.inBins ? '✓ In the bins' : (unit.url ? 'Not yet pulled' : '—');
+  binCell.append(binStatus);
+}
+</script>
+</body></html>
